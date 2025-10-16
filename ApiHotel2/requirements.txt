@@ -1,0 +1,4 @@
+peewee
+PyMysql
+Flask
+bcrypt
